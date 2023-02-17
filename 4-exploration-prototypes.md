@@ -7,6 +7,7 @@ Could a story-choice based game (like a Twine game) be played within a 3D enviro
 2. How hard was it to get a good ending?
 3. Is there any point that confuses you?
 4. Did you have any moment where you don't know what to do?
+5. What emotions do you felt during the game?
 
 ## Notes from playtest:
 
@@ -24,6 +25,7 @@ If a player naviguates in a maze where their sense of location/direction is lost
 2. How hard was it to get a good ending?
 3. Is there any point that confuses you?
 4. Did you have any moment where you don't know what to do?
+5. What emotions do you felt during the game?
 
 ## Notes from playtest:
 
@@ -41,6 +43,7 @@ When the player is put in a platformer-like game with abnormal gravity (extrater
 2. How hard was it to get to the ending?
 3. Is there any point that confuses you?
 4. Did you have any moment where you don't know what to do?
+5. What emotions do you felt during the game?
 
 ## Notes from playtest:
 
@@ -58,6 +61,7 @@ Does having a transporter mechanism enhance the gameplay?
 2. How hard was it to get to the ending?
 3. Is there any point that confuses you?
 4. Did you have any moment where you don't know what to do?
+5. What emotions do you felt during the game?
 
 ## Notes from playtest:
 
