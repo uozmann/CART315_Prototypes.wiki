@@ -21,7 +21,7 @@ Could a story-choice based game (like a Twine game) be played within a 3D enviro
 If a player naviguates in a maze where their sense of location/direction is lost, could a trace-leaving game mechanism help them retrieve their sense of location?
 
 ## Questions for playtest:
-1. What is the game's goal?
+1. Does the marker spheres act only as "I've been here" indicators or do they help you orient yourself?
 2. How hard was it to get a good ending?
 3. Is there any point that confuses you?
 4. Did you have any moment where you don't know what to do?
